@@ -1,0 +1,6 @@
+{
+  "name": "智能微网 - 第三方开放管理系统",
+  "description": "一个用于管理第三方开放授权、站点范围、测点及指标权限的专业后台系统，支持模板化配置和高效的批量站点管理。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
